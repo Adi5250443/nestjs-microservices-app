@@ -1,0 +1,39 @@
+[
+  {
+    "id": "fullName",
+    "fieldType": "TEXT",
+    "label": "Full Name",
+    "placeholder": "Enter your full name",
+    "required": true,
+    "defaultValue": "",
+    "validation": {
+      "minLength": 2,
+      "maxLength": 50
+    }
+  },
+  {
+    "id": "email",
+    "fieldType": "TEXT",
+    "label": "Email Address",
+    "placeholder": "Enter your email",
+    "required": true,
+    "defaultValue": "",
+    "inputType": "email",
+    "validation": {
+      "pattern": "email"
+    }
+  },
+  {
+    "id": "gender",
+    "fieldType": "RADIO",
+    "label": "Gender",
+    "required": true,
+    "defaultValue": "",
+    "options": [
+      { "label": "Male", "value": "male" },
+      { "label": "Female", "value": "female" },
+      { "label": "Non-binary", "value": "non-binary" },
+      { "label": "Prefer not to say", "value": "prefer-not-to-say" }
+    ]
+  }
+]
